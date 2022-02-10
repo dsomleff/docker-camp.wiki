@@ -1,7 +1,7 @@
 ## Table of Contents
 1. [Containers vs Virtual Machines](https://github.com/dsomleff/docker-camp/wiki/Containers-vs-Virtual-Machines)
 2. [Dockerfile](https://github.com/dsomleff/docker-camp/wiki/Dockerfile)
-3. [Images & Containers](#iac)
+3. [Images & Containers](https://github.com/dsomleff/docker-camp/wiki/_new#images--containers)
 4. [Volumes](#volumes)
 5. [Bind Mounts](#bind)
 6. [ARGuments and ENVironment Variables](#arg-env)
