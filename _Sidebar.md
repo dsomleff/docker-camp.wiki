@@ -1,5 +1,5 @@
 ## Table of Contents
-[Containers vs Virtual Machines](https://github.com/dsomleff/docker-camp/wiki/Containers-vs-Virtual-Machines)
+1. [Containers vs Virtual Machines](https://github.com/dsomleff/docker-camp/wiki/Containers-vs-Virtual-Machines)
 2. [Dockerfile](https://github.com/dsomleff/docker-camp/wiki/Dockerfile)
 3. [Images & Containers](#iac)
 4. [Volumes](#volumes)
