@@ -3,7 +3,7 @@
 2. [Dockerfile](https://github.com/dsomleff/docker-camp/wiki/Dockerfile)
 3. [Images & Containers](https://github.com/dsomleff/docker-camp/wiki/Images-&-Containers)
 4. [Volumes](https://github.com/dsomleff/docker-camp/wiki/Volumes)
-5. [Bind Mounts](#bind)
+5. [Bind Mounts](https://github.com/dsomleff/docker-camp/wiki/Bind-Mounts)
 6. [ARGuments and ENVironment Variables](#arg-env)
 7. [Cross Container Communication](#ccc)
 8. [Commands](#commands)
