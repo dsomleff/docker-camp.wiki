@@ -7,7 +7,7 @@
 6. [ARGuments and ENVironment Variables](https://github.com/dsomleff/docker-camp/wiki/ARGuments-and-ENVironment-Variables)
 7. [Cross Container Communication](https://github.com/dsomleff/docker-camp/wiki/Cross-Container-Communication#cross-container-communication)
 8. [Commands](#commands)
-   - [Images](#comim)
+   - [Images](https://github.com/dsomleff/docker-camp/wiki/Images#images)
    - [Containers](#comcon)
    - [Volumes](#comvol)
    - [Docker Network](#network)
