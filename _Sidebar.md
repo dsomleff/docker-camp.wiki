@@ -9,5 +9,5 @@
 8. [Commands](#commands)
    - [Images](https://github.com/dsomleff/docker-camp/wiki/Images#images)
    - [Containers](https://github.com/dsomleff/docker-camp/wiki/Containers#containers)
-   - [Volumes](#comvol)
+   - [Volumes](https://github.com/dsomleff/docker-camp/wiki/Volumes-Commands)
    - [Docker Network](#network)
