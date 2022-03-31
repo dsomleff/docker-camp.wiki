@@ -10,3 +10,32 @@ Allow to setup and manage multiple containers in an easy way. One configuration 
 * `docker-compose up -d` - to run config file in detached mode
 * `docker-compose down` - to stop and remove all services, but it's NOT delete volumes
 * `docker-compose down -v` - to stop and remove all services + volumes
+
+## Syntax
+- `version` - MUST be specified, it's configure the feature available for running compose commands
+- `services` - list of containers that should be present, containers names it's up to you
+- `volumes` - docker should be aware of what volumes it should create for your services 
+<br/>
+
+for each service the same logic applies:
+- `image` - if container should be build on existed image
+<br/>
+
+or
+- `build: ./path_to_dockerfile` - if container should be build on existed Dockerfile
+- `volumes` - self explanatory. check the repo' code for more detail
+- `environment` - to specify env variables like: <br/>
+```js
+- MONGO_INITDB_ROOT_USERNAME=max
+- MONGO_INITDB_ROOT_PASSWORD=secret
+
+//or
+
+MONGO_INITDB_ROOT_USERNAME:max //you don't need dashes in front of the line if you have key:value pairs
+```
+<br/>
+
+or
+- `env_file: path_to` - if you have separate env files
+- `ports: host port:container internal port` - self explanatory. check the repo' code for more detail
+- `depends_on: service_name` - specify the services that you need to run the current service.
