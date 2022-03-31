@@ -22,7 +22,15 @@ for each service the same logic applies:
 <br/>
 
 or
-- `build: ./path_to_dockerfile` - if container should be build on existed Dockerfile
+- `build: ./path_to_dockerfile` - if container should be build on existed Dockerfile.
+```js
+// long form for build
+build:
+      context: ./backend
+      dockerfile: Dockerfile-dev
+      args:
+        some-args: 1
+```
 - `volumes` - self explanatory. check the repo' code for more detail
 - `environment` - to specify env variables like: <br/>
 ```js
@@ -37,5 +45,8 @@ MONGO_INITDB_ROOT_USERNAME:max //you don't need dashes in front of the line if y
 
 or
 - `env_file: path_to` - if you have separate env files
+<br/>
+
+- `networks: network_name` - if you would like to have a specifically named network. otherwise docker will create it for you 
 - `ports: host port:container internal port` - self explanatory. check the repo' code for more detail
 - `depends_on: service_name` - specify the services that you need to run the current service.
