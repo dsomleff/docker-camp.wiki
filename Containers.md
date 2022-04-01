@@ -20,4 +20,4 @@
 - `docker logs container-name` - fetches the logs that were printed by container.
 - `docker rm container_name` - remove container. Works only for stopped containers. You can remove a couple containers at once.
   - `docker container prune` - remove all stopped containers at once.
-- `docker exec` - allow to run additional commands inside of the container, which are not included into Dockerfile.
+- `docker exec container_name your_command` - allow to run additional commands inside of the container, which are not included into Dockerfile.
