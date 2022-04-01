@@ -42,7 +42,8 @@ or
 
 - `networks: network_name` - if you would like to have a specifically named network. otherwise docker will create it for you 
 - `ports: host port:container internal port` - self explanatory. check the repo' code for more detail
-- `depends_on: service_name` - specify the services that you need to run the current service.
+- `depends_on: service_name` - specify the services that you need to run the current service
+- to run service in interactive mode (`-it` flag) use `stdin_open: true` and `tty: true`
 
 ## Commands to run
 * `docker-compose up` - to run config file (pull/build all required images)
