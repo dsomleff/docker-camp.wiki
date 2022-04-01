@@ -49,7 +49,7 @@ or
 ## Commands to run
 * `docker-compose up` - to run config file (pull/build all required images)
 * `docker-compose up -d` - to run config file in detached mode
-* `docker-compose down` - to stop and remove all services, but it's NOT delete volumes
+* `docker-compose down` - to stop and remove all containers, but it's NOT delete volumes
 * `docker-compose down -v` - to stop and remove all services + volumes
 * add `--build` flag to rebuild images and then up services if you change something in Dockerfiles.
-* `docker-compose run service_name command` - to run utility services and interact with them.
+* `docker-compose run service_name command` - to run utility services and interact with them. DO NOT remove containers. use `--rm` flag for it.
