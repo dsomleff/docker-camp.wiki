@@ -44,9 +44,11 @@ or
 - `ports: host port:container internal port` - self explanatory. check the repo' code for more detail
 - `depends_on: service_name` - specify the services that you need to run the current service
 - to run service in interactive mode (`-it` flag) use `stdin_open: true` and `tty: true`
+- `container_name` - to set your own name for container.
 
 ## Commands to run
 * `docker-compose up` - to run config file (pull/build all required images)
 * `docker-compose up -d` - to run config file in detached mode
 * `docker-compose down` - to stop and remove all services, but it's NOT delete volumes
 * `docker-compose down -v` - to stop and remove all services + volumes
+* add `--build` flag to rebuild images and then up services if you change something in Dockerfiles.
