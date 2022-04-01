@@ -5,12 +5,6 @@ Allow to setup and manage multiple containers in an easy way. One configuration 
 * You can specify the `network` inside compose file, but by default, docker will do it for you. So when docker-compose file will be running, all services will be bound to one network automatically. 
 <br/>
 
-> Commands
-* `docker-compose up` - to run config file (pull/build all required images)
-* `docker-compose up -d` - to run config file in detached mode
-* `docker-compose down` - to stop and remove all services, but it's NOT delete volumes
-* `docker-compose down -v` - to stop and remove all services + volumes
-
 ## Syntax
 - `version` - MUST be specified, it's configure the feature available for running compose commands
 - `services` - list of containers that should be present, containers names it's up to you
@@ -50,3 +44,9 @@ or
 - `networks: network_name` - if you would like to have a specifically named network. otherwise docker will create it for you 
 - `ports: host port:container internal port` - self explanatory. check the repo' code for more detail
 - `depends_on: service_name` - specify the services that you need to run the current service.
+
+## Commands to run
+* `docker-compose up` - to run config file (pull/build all required images)
+* `docker-compose up -d` - to run config file in detached mode
+* `docker-compose down` - to stop and remove all services, but it's NOT delete volumes
+* `docker-compose down -v` - to stop and remove all services + volumes
