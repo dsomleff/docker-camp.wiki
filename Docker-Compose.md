@@ -52,3 +52,4 @@ or
 * `docker-compose down` - to stop and remove all services, but it's NOT delete volumes
 * `docker-compose down -v` - to stop and remove all services + volumes
 * add `--build` flag to rebuild images and then up services if you change something in Dockerfiles.
+* `docker-compose run service_name command` - to run utility services and interact with them.
