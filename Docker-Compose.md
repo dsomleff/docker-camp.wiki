@@ -46,6 +46,7 @@ or
 - to run service in interactive mode (`-it` flag) use `stdin_open: true` and `tty: true`
 - `container_name` - to set your own name for container.
 - `entrypoint: ["your", "command"]` - allows to overwrite/add additional commands into Dockerfile from docker-compose file.
+- `working_dir` = WORKDIR section in Dockerfile.
 
 ## Commands to run
 * `docker-compose up` - to run config file (pull/build all required images)
