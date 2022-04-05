@@ -42,7 +42,7 @@ or
 
 - `networks: network_name` - if you would like to have a specifically named network. otherwise docker will create it for you 
 - `ports: host port:container internal port` - self explanatory. check the repo' code for more detail
-- `depends_on: service_name` - specify the services that you need to run the current service
+- `depends_on: service_name` - specify the services that you need to run the current service. by using this, you now able to `up` all services from depends_on section by running only the service that contains it. `docker-compose up service_name` will up services from depends_on section. 
 - to run service in interactive mode (`-it` flag) use `stdin_open: true` and `tty: true`
 - `container_name` - to set your own name for container.
 
