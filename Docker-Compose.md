@@ -45,6 +45,7 @@ or
 - `depends_on: service_name` - specify the services that you need to run the current service. by using this, you now able to `up` all services from depends_on section by running only the service that contains it. `docker-compose up service_name` will up services from depends_on section. 
 - to run service in interactive mode (`-it` flag) use `stdin_open: true` and `tty: true`
 - `container_name` - to set your own name for container.
+- `entrypoint: ["your", "command"]` - allows to overwrite/add additional commands into Dockerfile from docker-compose file.
 
 ## Commands to run
 * `docker-compose up` - to run config file (pull/build all required images)
