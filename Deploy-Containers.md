@@ -4,3 +4,9 @@
 * Bind Mounts shouldn't be used in Production. Use COPY instead. No volumes as well. Code should not be changed on prod!!!
 * In some cases you may need build process (React app)
 * Multi-Containers Project may be split between different hosts
+
+## Deploy Notes
+* Prepare all image locally and then deploy it into remote machine is more practical choice. You can deploy all your code on remote machine, but it's brings too many unnecessary movements.
+* Create a new repo in Docker Hub.
+* Build image locally with the tag=your_repo_name.
+* Push you image into Hub by `docker push`.
