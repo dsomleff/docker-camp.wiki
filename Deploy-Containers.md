@@ -12,3 +12,4 @@
 * Build image locally with the tag=your_repo_name.
 * Push you image into Hub by `docker push`.
 * Run published image under your host terminal with the same commands as you do on your local machine.
+* Configure security group on your host machine to expose all required ports.
