@@ -6,7 +6,9 @@
 * Multi-Containers Project may be split between different hosts
 
 ## Deploy Notes
+> Simple (one container)
 * Prepare all image locally and then deploy it into remote machine is more practical choice. You can deploy all your code on remote machine, but it's brings too many unnecessary movements.
 * Create a new repo in Docker Hub.
 * Build image locally with the tag=your_repo_name.
 * Push you image into Hub by `docker push`.
+* Run published image under your host terminal with the same commands as you do on your local machine.
