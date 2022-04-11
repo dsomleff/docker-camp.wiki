@@ -17,4 +17,7 @@
 <br/>
 
 **Disadvantages:**
-_Fully responsible by developer: All software must be updated properly. Manage network and security group/ firewall. SSH connection to make a deploy._
+Fully responsible by developer: All software must be updated properly. Manage network and security group/ firewall. SSH connection to make a deploy.
+<br/>
+
+_Each cloud provider has it's own services that support automation deployment process, but each of the has it's own rules._
