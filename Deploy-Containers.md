@@ -25,3 +25,4 @@ _Each cloud provider has it's own services that support automation deployment pr
 > Multiple containers
 * Build each image separately based on your needs.
 * Push image to Docker Hub.
+* Add all pushed images into host cluster.
