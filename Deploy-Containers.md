@@ -13,4 +13,4 @@
 * Push you image into Hub by `docker push`.
 * Run published image under your host terminal with the same commands as you do on your local machine.
 * Configure security group on your host machine to expose all required ports.
-* After code changed, rebuild image, tag it and push them to Docker Hub and repeat all previous steps.
+* After code changed, rebuild image, tag it and push to Docker Hub. Then pull new image from your host and run it.
