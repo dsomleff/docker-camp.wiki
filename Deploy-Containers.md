@@ -14,3 +14,7 @@
 * Run published image under your host terminal with the same commands as you do on your local machine.
 * Configure security group on your host machine to expose all required ports.
 * After code changed, rebuild image, tag it and push to Docker Hub. Then pull new image from your host and run it.
+<br/>
+
+**Disadvantages:**
+_Fully responsible by developer: All software must be updated properly. Manage network and security group/ firewall. SSH connection to make a deploy._
