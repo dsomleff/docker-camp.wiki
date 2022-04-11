@@ -10,3 +10,4 @@
 
 
 - `docker tag old_image_name:old_tag(optional) new_image_name:new_tag(optional)` - rename Image.
+- `--target` - allow to run specific steps (`as builder`) in with multi-stages Dockerfile.
