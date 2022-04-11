@@ -13,3 +13,4 @@
 - `CMD` - this line will be executed when container is running. `CMD ["node", "server.js"]` e.g.. Without this line CMD of based image will be executed. This line should be ALWAYS the last line in the dockerfile.
 - `EXPOSE` - let docker know what port shout be expose from container to local system. Doesn't do anything. Only for documentation purposes.
 - `WORKDIR` - by default all commands run in the container's root folder. WORKDIR allows to specify folder for running commands.
+- Multiple usage of `FROM` is supported and called multi-stage builds
