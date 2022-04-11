@@ -1,4 +1,4 @@
-Allow to setup and manage multiple containers in an easy way. One configuration file, that replace multiple `docker run / docker build` commands. Works ONLY on one host/machines.
+Allow to setup and manage multiple containers in an easy way. One configuration file, that replace multiple `docker run / docker build` commands. Works ONLY on one host/machines. Works perfectly for local development, but for production deployment it's not convenient, because host provider needs all info (like CPU) to run your services and your local machine doesn't care about this things.
 <br/>
 * You can create a docker command first and then transform it into a docker-compose file.
 * By default, when you shut down docker-compose services all running containers will be removed.
