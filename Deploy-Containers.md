@@ -26,3 +26,4 @@ _Each cloud provider has it's own services that support automation deployment pr
 * Build each image separately based on your needs.
 * Push image to Docker Hub.
 * Add all pushed images into host cluster.
+* Tasks used to bind together containers on remote host.
