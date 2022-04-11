@@ -21,3 +21,7 @@ Fully responsible by developer: All software must be updated properly. Manage ne
 <br/>
 
 _Each cloud provider has it's own services that support automation deployment process, but each of the has it's own rules._
+
+> Multiple containers
+* Build each image separately based on your needs.
+* Push image to Docker Hub.
